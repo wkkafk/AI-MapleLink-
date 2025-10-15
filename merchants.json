@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "王记水果店",
+    "category": "农产品",
+    "address": "枫泾镇南街12号",
+    "description": "新鲜当日采摘水果，品种齐全，每天清晨上新。",
+    "phone": "13900001111",
+    "image": "images/merchant1.jpg",
+    "tags": [
+      "新鲜",
+      "实惠"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "老李修车",
+    "category": "服务",
+    "address": "枫泾巷口5号",
+    "description": "电动车和自行车维修，提供上门取送服务，经验丰富。",
+    "phone": "13900002222",
+    "image": "images/merchant2.jpg",
+    "tags": [
+      "上门",
+      "专业"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "小吃坊",
+    "category": "餐饮",
+    "address": "枫泾老街8号",
+    "description": "本地特色小吃，深受居民喜爱，口味地道且价格亲民。",
+    "phone": "13900003333",
+    "image": "images/merchant3.jpg",
+    "tags": [
+      "地道",
+      "人气"
+    ]
+  }
+]

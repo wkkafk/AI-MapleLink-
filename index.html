@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI MapleLink（智能枫商通）- 原型</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <div class="logo">AI MapleLink</div>
+    <div class="slogan">用科技连接枫泾每一天</div>
+  </header>
+
+  <main>
+    <section id="hero">
+      <input id="searchInput" placeholder="查找商家或问 AI：例如“哪里修电动车？”">
+      <button id="askAiBtn">向 AI 询问</button>
+      <div class="tabs">
+        <button class="tab active" data-cat="">全部</button>
+        <button class="tab" data-cat="餐饮">餐饮</button>
+        <button class="tab" data-cat="农产品">农产品</button>
+        <button class="tab" data-cat="服务">服务</button>
+      </div>
+    </section>
+
+    <section id="results">
+      <h2>推荐商家</h2>
+      <div id="merchantList" class="cards"></div>
+    </section>
+
+    <section id="chatSection">
+      <h2>AI 助手</h2>
+      <div id="chatBox" class="chatbox"></div>
+      <div class="chatInput">
+        <input id="chatInput" placeholder="向助手提问，例如：附近哪里买水果？">
+        <button id="sendChat">发送</button>
+      </div>
+    </section>
+
+    <section id="addMerchantSection">
+      <h2>上传商家信息（本地演示，数据写入本地存储）</h2>
+      <form id="addMerchantForm">
+        <input name="name" placeholder="店名" required>
+        <input name="category" placeholder="类型（餐饮/农产品/服务）" required>
+        <input name="address" placeholder="地址" required>
+        <input name="phone" placeholder="电话">
+        <textarea name="description" placeholder="简介"></textarea>
+        <button type="submit">提交</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <small>演示原型 - AI MapleLink | 团队：SmartLeaf Tech</small>
+  </footer>
+
+  <template id="cardTpl">
+    <div class="card">
+      <img class="thumb" src="images/placeholder.jpg">
+      <div class="card-body">
+        <h3 class="m-name"></h3>
+        <p class="m-desc"></p>
+        <p class="m-meta"></p>
+        <div class="card-actions">
+          <button class="viewBtn">查看</button>
+          <button class="callBtn">拨打</button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal">关闭</button>
+      <h2 id="detailName"></h2>
+      <p id="detailCategory"></p>
+      <p id="detailAddress"></p>
+      <p id="detailDesc"></p>
+      <p id="detailPhone"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(()=> console.log('Service Worker registered'))
+        .catch(err=> console.warn('SW registration failed', err));
+    }
+  </script>
+</body>
+</html>

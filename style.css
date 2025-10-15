@@ -1,0 +1,38 @@
+body{font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial; margin:0; background:#f4f7fb; color:#223;}
+header{background:linear-gradient(90deg,#0b79d0,#2bb673); color:white; padding:18px 20px; display:flex; align-items:center; justify-content:space-between;}
+.logo{font-weight:700;font-size:20px;}
+.slogan{opacity:0.9;font-size:14px;}
+main{max-width:980px;margin:18px auto;padding:0 16px;}
+#hero{display:flex;gap:8px;align-items:center;margin-bottom:12px;}
+#hero input{flex:1;padding:12px;border-radius:8px;border:1px solid #d0d7e6;}
+#hero button{padding:10px 14px;border-radius:8px;border:none;background:#0b79d0;color:white;}
+.tabs{margin-top:10px;}
+.tab{background:transparent;border:none;padding:6px 10px;border-radius:6px;margin-right:6px;cursor:pointer;}
+.tab.active{background:white;box-shadow:0 1px 3px rgba(0,0,0,0.1);}
+
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;}
+.card{background:white;border-radius:10px;box-shadow:0 2px 6px rgba(12,18,30,0.06);overflow:hidden;width:300px;display:flex;}
+.card img.thumb{width:110px;height:110px;object-fit:cover;}
+.card-body{padding:10px;flex:1;}
+.card-body h3{margin:0 0 6px 0;font-size:18px;}
+.card-body p{margin:0 0 6px 0;color:#46526a;font-size:14px;}
+.card-actions{display:flex;gap:8px;margin-top:8px;}
+.card-actions button{flex:1;padding:8px;border-radius:8px;border:none;background:#2bb673;color:white;cursor:pointer;}
+
+.chatbox{background:#fff;border-radius:8px;padding:12px;min-height:140px;max-height:300px;overflow:auto;border:1px solid #e3e8f0;}
+.chatbox .msg{margin-bottom:8px;padding:8px;border-radius:8px;display:inline-block;}
+.chatbox .user{background:#e6f0ff;}
+.chatbox .ai{background:#f0fff6;}
+
+.chatInput{display:flex;gap:8px;margin-top:8px;}
+.chatInput input{flex:1;padding:8px;border-radius:6px;border:1px solid #dfe7f3;}
+.chatInput button{padding:8px 12px;border-radius:6px;border:none;background:#0b79d0;color:white;}
+
+#addMerchantSection form{display:flex;flex-direction:column;gap:8px;margin-top:8px;}
+#addMerchantSection input,#addMerchantSection textarea{padding:8px;border-radius:6px;border:1px solid #dfe7f3;}
+
+footer{max-width:980px;margin:20px auto;color:#6b7789;text-align:center;padding-bottom:30px;}
+
+.modal{position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,0.4);display:flex;align-items:center;justify-content:center;}
+.modal-content{background:white;padding:20px;border-radius:10px;max-width:520px;width:90%;}
+.hidden{display:none;}
